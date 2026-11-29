@@ -40,6 +40,7 @@ I turn messy, manual processes into clean, structured data and reliable reportin
 **Analytics & Machine Learning**
 | Project | What it does | Tools |
 |---|---|---|
+| [NBA Player Performance ML](https://github.com/Chris-Barrera/Project4_Basketball) *(team project)* | Predicts player scoring and classifies performance with linear regression, logistic regression, and random forest; Tableau dashboards. I built the linear regression model | Python, scikit-learn, Tableau |
 | [credit-risk-classification](https://github.com/ShaniElyse/credit-risk-classification) | Predicts high-risk loans with logistic regression; handles class imbalance with resampling | Python, scikit-learn |
 | [python-api-challenge](https://github.com/ShaniElyse/python-api-challenge) | Pulls live weather data for hundreds of cities via API and tests how latitude affects climate | Python, REST APIs, pandas |
 
